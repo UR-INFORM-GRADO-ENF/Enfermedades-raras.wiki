@@ -1,6 +1,6 @@
 **Título:** Dificultades.
 
-![https://github.com/UR-INFORM-GRADO-ENF/Enfermedades-raras/blob/master/Diapositiva12.JPG](Diapositiva 12)
+![](https://github.com/UR-INFORM-GRADO-ENF/Enfermedades-raras/blob/master/Diapositiva12.JPG)
 
 El hecho de padecer una enfermedad rara es una situación bastante complicada tanto como para las personas que lo sufren como para su entorno familiar y social.
 En cuanto al entorno familiar, es una situación difícil por el hecho de no saber cómo actuar, es decir, una pareja principiante a la hora de tener un bebé no espera en absoluto que éste nazca con una enfermedad rara, y es difícil de aceptar. Esto también trae una carga económica ya que los tratamientos son muy caros. Además, también crea problemas educativos ya que la persona que lo padece va a tener dificultades a la hora de concentrarse en clase y demás.
