@@ -1,0 +1,5 @@
+![](https://github.com/UR-INFORM-GRADO-ENF/Enfermedades-raras/blob/master/P%C3%B3ster.JPG)
+
+Las enfermedades raras (ER), huérfanas o poco frecuentes son aquellas que tienen una baja prevalencia en la población. Hoy en dia 5 de cada 10.000 personas padecen enfermedades raras. Estas enfermedades suelen ser crónicas, invalidantes y más de un 80% son de origen genético. De todas las personas que padecen enfermedades raras, un 75% afecta a los niños pequeños, por lo tanto, un 25% a los adultos.Hoy en día hay varios proyectos en relación al tipo de enfermedad según el área en la cual se encuentra ubicada la enfermedad, como por ejemplo, Enfermedades hematológicas, Enfermedades renales, Enfermedades
+de la piel, Enfermedades oculares, Enfermedades cardíacas, Enfermedades endocrinas, Enfermedades respiratorias.
+De todas las enfermedades raras que existen hoy en día, ta solo un un 43% de ellas tienen tratamiento. Entre esos tratamientos encontramos tanto cardiovasculares, como hematológicos, metabolicos, etc.
