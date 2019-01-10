@@ -18,6 +18,8 @@
 
 **Artículo 4:** Curso Atención Sociosanitaria y Educativa en Enfermedades Raras.
 
-**Resumen:**
+**Resumen:** Durante el año 2015 se han identificado 500 proyectos de investigación biomédica/sanitaria en marcha centrados en una o varias ER. El 21,4% de estos proyectos son cooperativos entre varios grupos de investigación. Entre estos proyectos se han identificado cerca de 2.000 enfermedades raras en estudio (las enfermedades están recogidas
+mediante la clasificación de Orphanet). Asimismo, se han identificado 374 investigadores responsables de estas investigaciones y un total de 119 centros de investigación implicados en el desarrollo de estos proyectos. El importe global de financiación de los proyectos recogidos en MAPER que estaban activos en 2015 es de 94.027.543€1, aportados
+por 71 agencias financiadoras de muy distinta naturaleza. Se han identificado cerca de 2000 enfermedades raras diferentes, según terminología Orphanet, que están siendo investigadas en dichos proyectos. Es necesario resaltar que algunos proyectos hacen abordajes sobre un grupo amplio de ellas pudiendo cubrir un grupo heterogéneo de ERs, especialmente en aquellos proyectos orientados a diagnóstico y búsqueda de nuevas variantes genéticas responsables de enfermedad. A continuación se muestra un listado de las enfermedades más estudiadas en base a proyectos de investigación activos en 2015. 
 
 **Link:** [Artículo 4](https://github.com/UR-INFORM-GRADO-ENF/Enfermedades-raras/blob/master/marcoactualerespaa.pdf)
